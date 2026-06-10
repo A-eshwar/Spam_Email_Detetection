@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spam Email Detector</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <div class="logo">
+                <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <h1>Spam <span>Detector</span></h1>
+            <p>Analyze your emails with machine learning to detect potential spam threats.</p>
+        </header>
+        
+        <main>
+            <div class="input-section">
+                <label for="email-input">Email Content</label>
+                <textarea id="email-input" placeholder="Paste the email content here to analyze... e.g. 'Subject: congratulations! you've won a free iPhone! click here to claim your prize.'"></textarea>
+                <div class="controls">
+                    <button id="clear-btn" class="btn-secondary"><i class="fa-solid fa-eraser"></i> Clear</button>
+                    <button id="analyze-btn" class="btn-primary"><i class="fa-solid fa-magnifying-glass"></i> Analyze Email</button>
+                </div>
+            </div>
+            
+            <div class="results-section hidden" id="results-container">
+                <div class="result-card" id="result-card">
+                    <div class="result-icon" id="result-icon">
+                        <!-- Icon injected by JS -->
+                    </div>
+                    <div class="result-details">
+                        <h2 id="result-title">Analyzing...</h2>
+                        <div class="probability-bar-container">
+                            <div class="probability-bar" id="probability-bar"></div>
+                        </div>
+                        <p id="result-desc" class="result-desc"></p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
