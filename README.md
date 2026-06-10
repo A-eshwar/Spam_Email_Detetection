@@ -1,5 +1,7 @@
 # Spam Email Detector 📧
 
+**Live Demo:** [https://spamemaildetetection.streamlit.app/](https://spamemaildetetection.streamlit.app/)
+
 A machine learning application to classify emails as **Spam** or **Not Spam**. This project offers both a Flask and a Streamlit web interface for easy interaction.
 
 ## Features
